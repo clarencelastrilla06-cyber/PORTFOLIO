@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clarence Hope F. Lastrilla | BSIT-2E Portfolio</title>
+  <meta name="description" content="Personal portfolio website of Clarence Hope F. Lastrilla, a BSIT-2E student passionate about web design, technology, basketball, and storytelling through movies." />
+  <meta name="author" content="Clarence Hope F. Lastrilla" />
+  <meta name="theme-color" content="#9333ea" />
+
+  <!-- Open Graph / Social Share Metadata -->
+  <meta property="og:title" content="Clarence Hope F. Lastrilla | BSIT-2E Portfolio" />
+  <meta property="og:description" content="Dedicated BSIT-2E student & aspiring IT builder combining web design, basketball discipline, and creative storytelling." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Clarence<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Timeline</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn print-btn" id="printResumeBtn" type="button" aria-label="Print or save portfolio as PDF" title="Print / Save PDF">
+          <span aria-hidden="true">🖨️</span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            BSIT-2E • Open to School Collabs &amp; Projects
+          </span>
+          <h1>Hi, I'm <span class="gradient-text">Clarence Hope F. Lastrilla</span></h1>
+          <p class="hero-role" aria-live="polite">
+            <span class="role-prefix">Currently:</span>
+            <span class="typing-text" id="typingText">BSIT-2E Student &amp; Aspiring Web Builder</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-subtitle">
+            A dedicated <strong>BSIT-2E Student &amp; Aspiring IT Builder</strong> who brings the teamwork
+            of basketball, the imagination of great movies, and curiosity into every project I create.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#about" class="btn btn-secondary">Get to Know Me</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me →</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Featured Concepts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Skills &amp; Strengths</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Hustle &amp; Heart</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="profile-card">
+            <div class="profile-cover">
+              <img src="images/profile-cover.jpg" alt="" aria-hidden="true" />
+            </div>
+            <div class="profile-card-body">
+              <div class="avatar-container">
+                <div class="avatar-wrapper">
+                  <!-- EDIT: Replace images/profile.jpg or use the camera button to preview a different photo -->
+                  <img id="profilePhoto" src="images/profile.jpg" alt="Clarence Hope F. Lastrilla" />
+                  <svg id="avatarFallback" class="avatar-svg" hidden viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clarence Hope F. Lastrilla avatar illustration">
+                    <defs>
+                      <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#9333ea" />
+                        <stop offset="100%" stop-color="#c084fc" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="96" fill="url(#avatarBg)" opacity="0.15" />
+                    <circle cx="100" cy="78" r="34" fill="url(#avatarBg)" />
+                    <path d="M40 168 C40 132, 160 132, 160 168" fill="url(#avatarBg)" />
+                  </svg>
+                </div>
+                <button type="button" class="avatar-upload-btn" id="photoUploadBtn" title="Upload or change profile photo" aria-label="Upload or change profile photo">
+                  📷
+                </button>
+                <input type="file" id="photoUploadInput" accept="image/*" hidden />
+              </div>
+
+              <div class="profile-meta">
+                <h2>Clarence Hope F. Lastrilla</h2>
+                <p>BSIT-2E • IT Student</p>
+                <span class="location-pill">📍 Philippines</span>
+              </div>
+
+              <div class="profile-tags">
+                <span>🏀 Basketball</span>
+                <span>🎬 Movies</span>
+                <span>💻 Web Design</span>
+              </div>
+
+              <div class="profile-actions">
+                <button type="button" class="mini-action-btn" id="copyEmailHero">
+                  ✉️ Copy Email
+                </button>
+                <a href="https://www.instagram.com/hooppzz3" target="_blank" rel="noopener noreferrer" class="mini-action-btn">
+                  📸 @hooppzz3
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2>Who I Am</h2>
+          <p>A closer look at my story, hobbies, and mindset as a student builder.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card reveal">
+            <h3>My Story</h3>
+            <p>
+              Hello! I'm <strong>Clarence Hope F. Lastrilla</strong>, a curious and motivated
+              <strong>BSIT-2E</strong> student who enjoys learning how websites and digital systems come
+              together—from clean page layouts to interactive ideas that make schoolwork more engaging.
+            </p>
+            <p>
+              Outside the classroom, you'll usually find me on the court playing <strong>basketball</strong>
+              or unwinding while <strong>watching movies</strong>. Basketball taught me discipline,
+              teamwork, and staying calm under pressure, while movies inspire my creativity, eye for
+              visuals, and appreciation for good storytelling.
+            </p>
+
+            <div class="interests-block">
+              <h4>Hobbies &amp; Interests</h4>
+              <div class="chip-list">
+                <span class="chip">🏀 Playing Basketball</span>
+                <span class="chip">🎬 Watching Movies</span>
+                <span class="chip">💻 Web Design</span>
+                <span class="chip">🎨 Creative Layouts</span>
+                <span class="chip">🎵 Music</span>
+                <span class="chip">📚 Learning New Skills</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-details reveal" data-delay="100">
+            <div class="info-card card">
+              <h3>Quick Facts</h3>
+              <ul class="facts-list">
+                <li>
+                  <span class="fact-label">Full Name</span>
+                  <span class="fact-value">Clarence Hope F. Lastrilla</span>
+                </li>
+                <li>
+                  <span class="fact-label">Course &amp; Section</span>
+                  <span class="fact-value">BSIT-2E</span>
+                </li>
+                <li>
+                  <span class="fact-label">Top Hobbies</span>
+                  <span class="fact-value">Basketball &amp; Movies</span>
+                </li>
+                <li>
+                  <span class="fact-label">Strengths</span>
+                  <span class="fact-value">Teamwork &amp; Creativity</span>
+                </li>
+                <li>
+                  <span class="fact-label">Goal</span>
+                  <span class="fact-value">Keep growing &amp; building great work</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="quote-card card">
+              <blockquote>
+                "Play with heart, stay curious like a storyteller, and give your best every single day—on the court and in every project."
+              </blockquote>
+              <cite>— Clarence Hope F. Lastrilla</cite>
+            </div>
+          </div>
+        </div>
+
+        <!-- Passions & Mindset Pillars -->
+        <div class="pillars-grid">
+          <article class="card pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">🏀</span>
+            <h3>Court Discipline</h3>
+            <p>Consistency, quick decision-making, and trusting the team—values I bring from basketball straight into group IT projects.</p>
+          </article>
+          <article class="card pillar-card reveal" data-delay="100">
+            <span class="pillar-icon" aria-hidden="true">🎬</span>
+            <h3>Visual Storytelling</h3>
+            <p>Great movies teach pacing, mood, and composition—ideas that guide how I structure pages, colors, and user flow.</p>
+          </article>
+          <article class="card pillar-card reveal" data-delay="200">
+            <span class="pillar-icon" aria-hidden="true">💻</span>
+            <h3>Hands-On Building</h3>
+            <p>Turning class lessons in HTML, CSS, and JavaScript into responsive, interactive pages that feel clean and memorable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2>Skills &amp; Strengths</h2>
+          <p>A mix of digital skills, creative tools, and teamwork values I bring to school projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-category reveal">
+            <h3>Technical &amp; Digital</h3>
+            <div class="skill-item">
+              <div class="skill-label"><span>HTML5 &amp; Page Structure</span><span>90%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>CSS3 &amp; Responsive Design</span><span>85%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>JavaScript Interactivity</span><span>75%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Productivity &amp; Office Tools</span><span>90%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+            </div>
+          </div>
+
+          <div class="card skill-category reveal" data-delay="100">
+            <h3>Creative &amp; Media</h3>
+            <div class="skill-item">
+              <div class="skill-label"><span>Presentation &amp; Visual Slides</span><span>90%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Canva &amp; Graphic Layout</span><span>82%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Storytelling &amp; Video Sense</span><span>80%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Research &amp; Organization</span><span>85%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+            </div>
+          </div>
+
+          <div class="card skill-category reveal" data-delay="200">
+            <h3>Personal &amp; Soft Skills</h3>
+            <ul class="soft-skills-list">
+              <li>🏀 Teamwork &amp; Sportsmanship</li>
+              <li>⏱️ Discipline &amp; Time Management</li>
+              <li>🧠 Focus &amp; Problem-Solving</li>
+              <li>🎬 Creativity &amp; Visual Appreciation</li>
+              <li>🗣️ Clear Communication &amp; Collaboration</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="toolkit-bar card reveal">
+          <span class="toolkit-label">Tools &amp; Focus Areas</span>
+          <div class="chip-list">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3 / Flexbox &amp; Grid</span>
+            <span class="chip">JavaScript (DOM)</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Canva</span>
+            <span class="chip">Responsive UI</span>
+            <span class="chip">Git &amp; GitHub Basics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2>Featured Projects &amp; Concepts</h2>
+          <p>School works and creative project ideas inspired by my interests. Click any project to inspect details.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+          <button class="filter-btn" type="button" data-filter="design">Design</button>
+          <button class="filter-btn" type="button" data-filter="school">School</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="web school">
+            <div class="project-banner banner-1">
+              <img src="images/project-portfolio.jpg" alt="Dark purple developer desk setup displaying web layout wireframes" loading="lazy" />
+              <span class="project-badge">🌐 Web • Live</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <h3>Personal About Me Portfolio</h3>
+              <p>
+                My responsive school portfolio website introducing who I am, my hobbies, personal
+                motto, and skills with light and dark mode support.
+              </p>
+              <button
+                type="button"
+                class="project-link project-detail-btn"
+                data-title="Personal About Me Portfolio"
+                data-category="Web • School Project"
+                data-status="Live &amp; Interactive"
+                data-summary="A responsive personal portfolio built with semantic HTML5, CSS Grid/Flexbox, custom dark/light theming, live photo preview upload, animated skill bars, project filters, and a working email workflow."
+                data-features="Responsive mobile-first navigation|Dark &amp; Light theme persistence|Live profile photo upload preview|Animated skill bars &amp; scroll reveal|Interactive project modal &amp; PDF print view"
+                data-stack="HTML5, CSS3, Vanilla JavaScript"
+                data-cta-href="#home"
+                data-cta-label="Back to Top Preview"
+              >
+                Inspect Project →
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="design school" data-delay="80">
+            <div class="project-banner banner-2">
+              <img src="images/project-movies.jpg" alt="Atmospheric dark purple cinema projector and film frames concept" loading="lazy" />
+              <span class="project-badge">🎬 Design</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>UI Concept</span><span>Movies</span><span>Layout</span>
+              </div>
+              <h3>Movie Watchlist &amp; Review Hub</h3>
+              <p>
+                A visual concept inspired by my love for cinema—organizing favorite films, genres,
+                short reviews, and must-watch recommendations.
+              </p>
+              <button
+                type="button"
+                class="project-link project-detail-btn"
+                data-title="Movie Watchlist &amp; Review Hub"
+                data-category="Design • School Concept"
+                data-status="UI/UX Concept"
+                data-summary="A cinema-inspired web interface concept designed to categorize watched films, highlight favorite genres, rate storytelling/visuals, and share recommendations with classmates."
+                data-features="Genre &amp; mood filter chips|Watchlist vs. Watched tabs|5-star rating &amp; short review cards|Poster-inspired dark purple aesthetic"
+                data-stack="UI Layout, Color Theory, HTML/CSS Prototype"
+                data-cta-href="#contact"
+                data-cta-label="Ask About This Concept"
+              >
+                Inspect Project →
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web" data-delay="160">
+            <div class="project-banner banner-3">
+              <img src="images/project-basketball.jpg" alt="Neon purple indoor basketball court and analytics arc concept" loading="lazy" />
+              <span class="project-badge">🏀 Sports</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Sports</span><span>Design</span><span>Web Idea</span>
+              </div>
+              <h3>Basketball Game &amp; Stats Tracker</h3>
+              <p>
+                A clean student project concept for keeping track of team schedules, match scores,
+                and key highlights with friends and classmates.
+              </p>
+              <button
+                type="button"
+                class="project-link project-detail-btn"
+                data-title="Basketball Game &amp; Stats Tracker"
+                data-category="Web • Sports App Idea"
+                data-status="Interactive Concept"
+                data-summary="A lightweight scoreboard and game log web app idea tailored for friendly pickup games and school intramurals—tracking points, assists, rebounds, and upcoming match schedules."
+                data-features="Quick score &amp; quarter counter|Team roster &amp; player stat cards|Match schedule &amp; results log|Mobile-friendly courtside layout"
+                data-stack="HTML5, CSS Grid, JavaScript State"
+                data-cta-href="#contact"
+                data-cta-label="Collaborate on This"
+              >
+                Inspect Project →
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web design school" data-delay="240">
+            <div class="project-banner banner-4">
+              <div class="mini-ui mini-ui-board" aria-hidden="true">
+                <div class="mini-col"><span></span><span></span></div>
+                <div class="mini-col"><span></span></div>
+                <div class="mini-col"><span></span><span></span></div>
+              </div>
+              <span class="project-badge">📚 Student Tool</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>BSIT-2E</span><span>Productivity</span><span>UI</span>
+              </div>
+              <h3>BSIT-2E Study &amp; Task Board</h3>
+              <p>
+                A student planner concept for organizing lab activities, project deadlines, and group
+                task assignments in one clean dashboard.
+              </p>
+              <button
+                type="button"
+                class="project-link project-detail-btn"
+                data-title="BSIT-2E Study &amp; Task Board"
+                data-category="Web • Design • School"
+                data-status="Planned Student Tool"
+                data-summary="A focused productivity board concept built for IT students to track weekly subjects, upcoming lab submissions, and group project milestones without visual clutter."
+                data-features="To-Do / In-Progress / Done columns|Subject color tags|Deadline countdown reminders|LocalStorage offline persistence"
+                data-stack="HTML5, CSS3, JavaScript LocalStorage"
+                data-cta-href="#contact"
+                data-cta-label="Send Feedback"
+              >
+                Inspect Project →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Timeline Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Journey</span>
+          <h2>Growth &amp; Milestones</h2>
+          <p>Moments that continue to shape my skills, character, and goals.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">2026 – Present</span>
+              <h3>BSIT-2E Web Foundations &amp; Portfolio</h3>
+              <p class="timeline-place">Student Journey</p>
+              <p>Building structured HTML, CSS, and JavaScript projects while sharpening my UI design, responsiveness, and presentation skills.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" data-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Ongoing</span>
+              <h3>Basketball &amp; Team Collaboration</h3>
+              <p class="timeline-place">On the Court &amp; In Class</p>
+              <p>Applying consistency, hustle, and teamwork learned from basketball to group school activities and shared deadlines.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" data-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Always</span>
+              <h3>Storytelling &amp; Creative Inspiration</h3>
+              <p class="timeline-place">Movies &amp; Visual Arts</p>
+              <p>Exploring different genres of films to spark fresh ideas in layout, mood, pacing, and visual storytelling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Connect</span>
+          <h2>Get In Touch</h2>
+          <p>Have feedback on my portfolio project or want to talk about tech, basketball, or movies? Send a message!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Contact Details</h3>
+            <p>You can reach me directly through the details below:</p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon">🎓</span>
+                <div>
+                  <strong>Course &amp; Section</strong>
+                  <span>BSIT-2E</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">✉️</span>
+                <div class="contact-detail-row">
+                  <div>
+                    <strong>Gmail</strong>
+                    <a href="mailto:clarencelastrilla@gmail.com">clarencelastrilla@gmail.com</a>
+                  </div>
+                  <button type="button" class="copy-chip-btn" id="copyEmailBtn">Copy</button>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">📘</span>
+                <div>
+                  <strong>Facebook</strong>
+                  <a href="https://www.facebook.com/clarence.fuentes.816124" target="_blank" rel="noopener noreferrer">facebook.com/clarence.fuentes.816124</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">📸</span>
+                <div>
+                  <strong>Instagram</strong>
+                  <a href="https://www.instagram.com/hooppzz3" target="_blank" rel="noopener noreferrer">@hooppzz3</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" data-delay="100" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-helper-text">
+              Fill out the form below to send an email straight to <strong>clarencelastrilla@gmail.com</strong>.
+            </p>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Alex Reyes" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="e.g. alex@example.com" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="e.g. Portfolio Feedback / School Project" />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message for Clarence..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            <div class="mailto-fallback" id="mailtoFallback" hidden>
+              <a href="#" id="mailtoDirectLink" class="btn btn-secondary btn-sm">Open Email App</a>
+              <button type="button" id="copyMessageBtn" class="btn btn-ghost btn-sm">Copy Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">✕</button>
+      <div class="modal-meta">
+        <span class="section-tag" id="modalCategory">Category</span>
+        <span class="modal-status" id="modalStatus">Status</span>
+      </div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-block">
+        <h4>Key Highlights</h4>
+        <ul class="modal-features" id="modalFeatures"></ul>
+      </div>
+      <div class="modal-block">
+        <h4>Tech &amp; Tools</h4>
+        <div class="chip-list" id="modalStack"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary" id="modalActionBtn">Continue</a>
+        <button type="button" class="btn btn-secondary" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Floating Back to Top -->
+  <button type="button" class="floating-top" id="floatingTop" aria-label="Scroll back to top" title="Back to top">↑</button>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Clarence Hope F. Lastrilla • BSIT-2E Portfolio.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

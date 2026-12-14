@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130f21" />
+      <stop offset="100%" stop-color="#06050a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#7e22ce" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity="0.7" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#f5f3ff" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="28">C<tspan fill="#c084fc">.</tspan></text>
+</svg>
