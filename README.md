@@ -1,5 +1,8 @@
 # Clarence Hope F. Lastrilla — BSIT-2E Portfolio
 
+**Live Website:** https://clarencelastrilla06-cyber.github.io/PORTFOLIO/  
+**GitHub Repository:** https://github.com/clarencelastrilla06-cyber/PORTFOLIO
+
 A responsive, black-purple themed personal portfolio built with HTML5, CSS3, and Vanilla JavaScript.
 
 ## Included Features
